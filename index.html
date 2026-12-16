@@ -3,17 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Портфолио схем BPMN — Анастасия Мифтахутдинова</title>
+    <title>Портфолио схем BPMN 2.0 — Анастасия Мифтахутдинова</title>
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 40px auto; max-width: 1100px; padding: 0 20px; color: #333; }
-        h1 { font-weight: 600; color: #222; }
-        .subtitle { color: #666; margin-bottom: 40px; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
-        .card { border: 1px solid #eaeaea; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05); transition: box-shadow 0.2s; }
-        .card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.1); }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 40px auto; max-width: 1200px; padding: 0 20px; color: #222; background: #fafafa; }
+        h1 { font-weight: 600; margin-bottom: 5px; }
+        .subtitle { color: #666; margin-bottom: 35px; font-size: 1.05rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 25px; }
+        .card { background: #fff; border: 1px solid #e5e5e5; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); transition: transform 0.15s, box-shadow 0.15s; display: flex; flex-direction: column; }
+        .card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.08); }
+        .card a { display: block; }
         .card img { width: 100%; height: auto; display: block; }
-        .card-caption { padding: 15px; font-size: 0.95rem; color: #555; }
-        .footer { margin-top: 60px; text-align: center; color: #888; font-size: 0.9rem; }
+        .card-caption { padding: 14px 16px; font-size: 0.95rem; color: #444; border-top: 1px solid #f0f0f0; }
+        .footer { margin-top: 50px; text-align: center; color: #777; font-size: 0.9rem; padding-bottom: 30px; }
+        a { color: #0366d6; text-decoration: none; }
+        a:hover { text-decoration: underline; }
     </style>
 </head>
 <body>
@@ -22,25 +25,49 @@
     <p class="subtitle">Бизнес-аналитик — Анастасия Мифтахутдинова</p>
 
     <div class="grid">
-        <!-- Схема 1 -->
+
         <div class="card">
-            <img src="process-1.png" alt="Схема процесса 1">
-            <div class="card-caption">Описание процесса 1 (можно заменить на своё)</div>
+            <a href="1_end_student_recruitment.png" target="_blank">
+                <img src="1_end_student_recruitment.png" alt="Завершение набора студентов">
+            </a>
+            <div class="card-caption">1. Завершение набора студентов</div>
         </div>
 
-        <!-- Схема 2 -->
         <div class="card">
-            <img src="process-2.png" alt="Схема процесса 2">
-            <div class="card-caption">Описание процесса 2</div>
+            <a href="2_final_documents.png" target="_blank">
+                <img src="2_final_documents.png" alt="Формирование итоговых документов">
+            </a>
+            <div class="card-caption">2. Итоговые документы</div>
         </div>
 
-        <!-- Схема 3 -->
         <div class="card">
-            <img src="process-3.png" alt="Схема процесса 3">
-            <div class="card-caption">Описание процесса 3</div>
+            <a href="3_vacation_planning.png" target="_blank">
+                <img src="3_vacation_planning.png" alt="Планирование отпусков">
+            </a>
+            <div class="card-caption">3. Планирование отпусков</div>
         </div>
 
-        <!-- Добавьте столько блоков .card, сколько у вас схем -->
+        <div class="card">
+            <a href="4_candidates_review.png" target="_blank">
+                <img src="4_candidates_review.png" alt="Рассмотрение кандидатов">
+            </a>
+            <div class="card-caption">4. Рассмотрение кандидатов</div>
+        </div>
+
+        <div class="card">
+            <a href="5_candidate%20selection.png" target="_blank">
+                <img src="5_candidate%20selection.png" alt="Отбор кандидатов">
+            </a>
+            <div class="card-caption">5. Отбор кандидатов</div>
+        </div>
+
+        <div class="card">
+            <a href="6_acceptance_incoming_inspection.png" target="_blank">
+                <img src="6_acceptance_incoming_inspection.png" alt="Приёмка входящих проверок">
+            </a>
+            <div class="card-caption">6. Приёмка входящих инспекций / проверок</div>
+        </div>
+
     </div>
 
     <div class="footer">
